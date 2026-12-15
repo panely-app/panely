@@ -1,0 +1,45 @@
+name: CI
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: ci-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  test:
+    name: Build and test
+    runs-on: macos-26
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v5
+
+      - name: Toolchain
+        run: |
+          xcodebuild -version
+          swift --version
+
+      - name: Cache SwiftPM build
+        uses: actions/cache@v4
+        with:
+          path: .build
+          key: spm-${{ runner.os }}-${{ hashFiles('Package.swift', 'Package.resolved', 'Vendor/SwiftTerm/Package.swift') }}
+          restore-keys: spm-${{ runner.os }}-
+
+      - name: Unit tests
+        run: swift test
+
+      - name: Build the app with Xcode
+        run: |
+          xcodebuild -project Panely.xcodeproj -scheme Panely -configuration Debug \
+            -destination 'platform=macOS' -skipPackagePluginValidation \
+            -derivedDataPath .build/xcode \
+            CODE_SIGN_IDENTITY=- CODE_SIGN_STYLE=Manual DEVELOPMENT_TEAM= \
+            build | tail -n 20
+          test "${PIPESTATUS[0]}" -eq 0
