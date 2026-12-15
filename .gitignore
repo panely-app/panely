@@ -5,3 +5,8 @@
 build/
 **/xcuserdata/
 .devteam
+
+# Local notes and Claude Code files that stay on this Mac
+MEMORY.md
+CLAUDE.local.md
+.claude/settings.local.json
