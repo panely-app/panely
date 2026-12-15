@@ -1,0 +1,640 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 77;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		06F7AEB417FFF16CF9DC03FA /* OpenWith.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3CF8F6421A5182708E81CB9D /* OpenWith.swift */; };
+		0FBFA1A139C585D738818C3D /* SwiftTerm in Frameworks */ = {isa = PBXBuildFile; productRef = 6A23F7B48D4FB7CABEFAB322 /* SwiftTerm */; };
+		2C7385E30458C30DB3EC614A /* GlobalHotKey.swift in Sources */ = {isa = PBXBuildFile; fileRef = 285399491E660F6DDD288D8C /* GlobalHotKey.swift */; };
+		30F040D6DFB0828ACF2D0A67 /* Appearance.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7849EED5E22F486028DA42E5 /* Appearance.swift */; };
+		311CD0F9F8F0906AD3B72790 /* SettingsStore.swift in Sources */ = {isa = PBXBuildFile; fileRef = D7EECD60F8F77854EEF0507C /* SettingsStore.swift */; };
+		3AE1096FC6C57A0C229B834C /* FileExplorer.swift in Sources */ = {isa = PBXBuildFile; fileRef = A5FBF1BAA6BFCCCD29D532B6 /* FileExplorer.swift */; };
+		47380E91275B2F62236AD5E0 /* GitModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = E6FA34AE1CC5E88C3788DAF2 /* GitModel.swift */; };
+		4989FA05B42A89A920401CF1 /* SessionStore.swift in Sources */ = {isa = PBXBuildFile; fileRef = E2BF1CADEFCFCF7A04639740 /* SessionStore.swift */; };
+		4A9B558B0DCF78C081EDFE6B /* SettingsPages.swift in Sources */ = {isa = PBXBuildFile; fileRef = F213FCD96F98CF39B27192AD /* SettingsPages.swift */; };
+		4C71C4FD4997C1061ECCC1B5 /* AddProjectPanel.swift in Sources */ = {isa = PBXBuildFile; fileRef = FB9C4338EEEF4CB65EE01446 /* AddProjectPanel.swift */; };
+		51FA777175B075D00BAF3A66 /* Views.swift in Sources */ = {isa = PBXBuildFile; fileRef = ED26D2D5049737FD6C1FB14F /* Views.swift */; };
+		59D319B54177791986F918E0 /* Composer.swift in Sources */ = {isa = PBXBuildFile; fileRef = BD1DA41078B65A664C2DA4EA /* Composer.swift */; };
+		5AC1B9562F9B19ACE1CE9BD4 /* main.swift in Sources */ = {isa = PBXBuildFile; fileRef = 27B6691BCF8997F91447D88C /* main.swift */; };
+		6084E2558B9128B7C92FF29D /* CommandPalette.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2C1A6BD1C6AF5A9F6B5506D3 /* CommandPalette.swift */; };
+		614F510DE9F7EFBE5FE5113A /* DeployPanel.swift in Sources */ = {isa = PBXBuildFile; fileRef = A5F1F074623533F84768A9CC /* DeployPanel.swift */; };
+		67A4F74888F0B2EC62DD16DF /* Theme.swift in Sources */ = {isa = PBXBuildFile; fileRef = F4334FE4550626C6B859065E /* Theme.swift */; };
+		6C34D607872BFA2CF48ADA41 /* SettingsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = B177E5174268487E006C7407 /* SettingsView.swift */; };
+		749BC1568BF3277AF71D8F1A /* PanelyApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = AE10074D510A717646B1E177 /* PanelyApp.swift */; };
+		79DD827D8012F743424FCFBB /* THIRD_PARTY_NOTICES.md in Resources */ = {isa = PBXBuildFile; fileRef = 3D65614CACEEA9CD90273E0C /* THIRD_PARTY_NOTICES.md */; };
+		7C10E14482C4CB2782E4ED60 /* PanelyCore in Frameworks */ = {isa = PBXBuildFile; productRef = 09DB6EA67BE4AC6A186CC42D /* PanelyCore */; };
+		7F4BCE279C1EC04DEE132FE9 /* Notifier.swift in Sources */ = {isa = PBXBuildFile; fileRef = 23021C9FD14022E929C7F74D /* Notifier.swift */; };
+		8481790B2BA528DEE6D5826C /* GitViews.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3416F813A6D43E7FB7481867 /* GitViews.swift */; };
+		8D66A4ABFA564B354AA42B56 /* SourceControlPanel.swift in Sources */ = {isa = PBXBuildFile; fileRef = B74957E317268FDA6539F63C /* SourceControlPanel.swift */; };
+		8DF5A9E697E58DCC8E960C17 /* QuickTerminal.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3AB4BD1330B85CE3F7F9F05F /* QuickTerminal.swift */; };
+		A5711488202976622E5B9347 /* PanelyCore in Frameworks */ = {isa = PBXBuildFile; productRef = 27305A61E1E0DED193F23567 /* PanelyCore */; };
+		AC155411C5900863504F833F /* AgentUsageModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = 912267572CEC19D811B7A1CA /* AgentUsageModel.swift */; };
+		B490BCA40E9E437BA76E23DD /* Workspace.swift in Sources */ = {isa = PBXBuildFile; fileRef = 49A088BED1EC7DE56009524D /* Workspace.swift */; };
+		B4CFF8FD84E77168F35ECBA2 /* AddSSHProject.swift in Sources */ = {isa = PBXBuildFile; fileRef = C05D62CBDB0F77C4C9DD7896 /* AddSSHProject.swift */; };
+		B77DD8F50ABB7857A7A3639B /* Editor in Resources */ = {isa = PBXBuildFile; fileRef = 8F547BE8BF589AD11A62F4EB /* Editor */; };
+		BF448474BF4AFD7BC22FCC85 /* PanelyTerminalServer in Embed Dependencies */ = {isa = PBXBuildFile; fileRef = 608ADFC5C29B5FF4BF92FF1F /* PanelyTerminalServer */; settings = {ATTRIBUTES = (CodeSignOnCopy, RemoveHeadersOnCopy, ); }; };
+		CDFCC6277C032CB39FF4B1E6 /* Editor.swift in Sources */ = {isa = PBXBuildFile; fileRef = 584C1CAC878255BA07EBEB9D /* Editor.swift */; };
+		CE19EDF5A4E57E16B7C05420 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 3BDE9CF39253CFC9F1AC1AE8 /* Assets.xcassets */; };
+		D2542FFACB542FA304DFFD7B /* ProjectGroups.swift in Sources */ = {isa = PBXBuildFile; fileRef = A2F7122D7A0CC86FEB0678D6 /* ProjectGroups.swift */; };
+		DB50A74895D89AC47B75E49D /* RemoteTerminal.swift in Sources */ = {isa = PBXBuildFile; fileRef = 98FBB6605C73E57DC20309FB /* RemoteTerminal.swift */; };
+		EA219761394C5E5265AA52F2 /* SubagentPanel.swift in Sources */ = {isa = PBXBuildFile; fileRef = B31E7EC4AFAD4B14CE88B53B /* SubagentPanel.swift */; };
+		EAE8B8461485327C39FD11A6 /* TabAgent.swift in Sources */ = {isa = PBXBuildFile; fileRef = AD5A7C6907D8261CA1E73A75 /* TabAgent.swift */; };
+		EC8C1F3E2822F167EFE1C4BC /* LICENSE in Resources */ = {isa = PBXBuildFile; fileRef = F376DCADB8CC9889BD3C92FA /* LICENSE */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXContainerItemProxy section */
+		764599E470326349947E6B17 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = E963D312B22B37372B421969 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = CFAAA067EDD9D865B40B4181;
+			remoteInfo = PanelyTerminalServer;
+		};
+/* End PBXContainerItemProxy section */
+
+/* Begin PBXCopyFilesBuildPhase section */
+		9F75D015DC0946BEAAFD0E4A /* Embed Dependencies */ = {
+			isa = PBXCopyFilesBuildPhase;
+			buildActionMask = 2147483647;
+			dstPath = "";
+			dstSubfolderSpec = 6;
+			files = (
+				BF448474BF4AFD7BC22FCC85 /* PanelyTerminalServer in Embed Dependencies */,
+			);
+			name = "Embed Dependencies";
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXCopyFilesBuildPhase section */
+
+/* Begin PBXFileReference section */
+		1703C3E08266F77BA31418A0 /* SwiftTerm */ = {isa = PBXFileReference; lastKnownFileType = folder; name = SwiftTerm; path = Vendor/SwiftTerm; sourceTree = SOURCE_ROOT; };
+		23021C9FD14022E929C7F74D /* Notifier.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Notifier.swift; sourceTree = "<group>"; };
+		27B6691BCF8997F91447D88C /* main.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = main.swift; sourceTree = "<group>"; };
+		285399491E660F6DDD288D8C /* GlobalHotKey.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = GlobalHotKey.swift; sourceTree = "<group>"; };
+		2945D28A2F49855E1F05E9C8 /* Panely.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = Panely.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		2C1A6BD1C6AF5A9F6B5506D3 /* CommandPalette.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CommandPalette.swift; sourceTree = "<group>"; };
+		3416F813A6D43E7FB7481867 /* GitViews.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = GitViews.swift; sourceTree = "<group>"; };
+		3AB4BD1330B85CE3F7F9F05F /* QuickTerminal.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = QuickTerminal.swift; sourceTree = "<group>"; };
+		3BDE9CF39253CFC9F1AC1AE8 /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+		3CF8F6421A5182708E81CB9D /* OpenWith.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = OpenWith.swift; sourceTree = "<group>"; };
+		3D65614CACEEA9CD90273E0C /* THIRD_PARTY_NOTICES.md */ = {isa = PBXFileReference; lastKnownFileType = net.daringfireball.markdown; path = THIRD_PARTY_NOTICES.md; sourceTree = "<group>"; };
+		49A088BED1EC7DE56009524D /* Workspace.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Workspace.swift; sourceTree = "<group>"; };
+		584C1CAC878255BA07EBEB9D /* Editor.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Editor.swift; sourceTree = "<group>"; };
+		608ADFC5C29B5FF4BF92FF1F /* PanelyTerminalServer */ = {isa = PBXFileReference; includeInIndex = 0; path = PanelyTerminalServer; sourceTree = BUILT_PRODUCTS_DIR; };
+		7849EED5E22F486028DA42E5 /* Appearance.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Appearance.swift; sourceTree = "<group>"; };
+		8F547BE8BF589AD11A62F4EB /* Editor */ = {isa = PBXFileReference; lastKnownFileType = folder; name = Editor; path = Support/Editor; sourceTree = SOURCE_ROOT; };
+		912267572CEC19D811B7A1CA /* AgentUsageModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AgentUsageModel.swift; sourceTree = "<group>"; };
+		98FBB6605C73E57DC20309FB /* RemoteTerminal.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RemoteTerminal.swift; sourceTree = "<group>"; };
+		A2F7122D7A0CC86FEB0678D6 /* ProjectGroups.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ProjectGroups.swift; sourceTree = "<group>"; };
+		A5F1F074623533F84768A9CC /* DeployPanel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DeployPanel.swift; sourceTree = "<group>"; };
+		A5FBF1BAA6BFCCCD29D532B6 /* FileExplorer.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = FileExplorer.swift; sourceTree = "<group>"; };
+		AD5A7C6907D8261CA1E73A75 /* TabAgent.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TabAgent.swift; sourceTree = "<group>"; };
+		AE10074D510A717646B1E177 /* PanelyApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PanelyApp.swift; sourceTree = "<group>"; };
+		B177E5174268487E006C7407 /* SettingsView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SettingsView.swift; sourceTree = "<group>"; };
+		B31E7EC4AFAD4B14CE88B53B /* SubagentPanel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SubagentPanel.swift; sourceTree = "<group>"; };
+		B74957E317268FDA6539F63C /* SourceControlPanel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SourceControlPanel.swift; sourceTree = "<group>"; };
+		BD1DA41078B65A664C2DA4EA /* Composer.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Composer.swift; sourceTree = "<group>"; };
+		BF6D4765EEFDC4A13EF68188 /* panely */ = {isa = PBXFileReference; lastKnownFileType = folder; name = panely; path = .; sourceTree = SOURCE_ROOT; };
+		C05D62CBDB0F77C4C9DD7896 /* AddSSHProject.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AddSSHProject.swift; sourceTree = "<group>"; };
+		D7EECD60F8F77854EEF0507C /* SettingsStore.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SettingsStore.swift; sourceTree = "<group>"; };
+		E2BF1CADEFCFCF7A04639740 /* SessionStore.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SessionStore.swift; sourceTree = "<group>"; };
+		E6FA34AE1CC5E88C3788DAF2 /* GitModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = GitModel.swift; sourceTree = "<group>"; };
+		ED26D2D5049737FD6C1FB14F /* Views.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Views.swift; sourceTree = "<group>"; };
+		F213FCD96F98CF39B27192AD /* SettingsPages.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SettingsPages.swift; sourceTree = "<group>"; };
+		F376DCADB8CC9889BD3C92FA /* LICENSE */ = {isa = PBXFileReference; path = LICENSE; sourceTree = "<group>"; };
+		F4334FE4550626C6B859065E /* Theme.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Theme.swift; sourceTree = "<group>"; };
+		FB9C4338EEEF4CB65EE01446 /* AddProjectPanel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AddProjectPanel.swift; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		EB200CBD472AE3AD94291520 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				7C10E14482C4CB2782E4ED60 /* PanelyCore in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		F3BABE3EE092DD9994CE84A5 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				A5711488202976622E5B9347 /* PanelyCore in Frameworks */,
+				0FBFA1A139C585D738818C3D /* SwiftTerm in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		0B7AA6DEFFEC27817FAB790D /* Sources */ = {
+			isa = PBXGroup;
+			children = (
+				819316814D3545FC09EA6E76 /* Panely */,
+				77FBF22158BAD38F8581E530 /* PanelyTerminalServer */,
+			);
+			path = Sources;
+			sourceTree = "<group>";
+		};
+		208C738736B4C7038CCEC47C /* Support */ = {
+			isa = PBXGroup;
+			children = (
+				3BDE9CF39253CFC9F1AC1AE8 /* Assets.xcassets */,
+				8F547BE8BF589AD11A62F4EB /* Editor */,
+			);
+			path = Support;
+			sourceTree = "<group>";
+		};
+		549474444F67B926D6364864 = {
+			isa = PBXGroup;
+			children = (
+				F376DCADB8CC9889BD3C92FA /* LICENSE */,
+				3D65614CACEEA9CD90273E0C /* THIRD_PARTY_NOTICES.md */,
+				A44728C3ECCD0D828ED6D01B /* Packages */,
+				0B7AA6DEFFEC27817FAB790D /* Sources */,
+				208C738736B4C7038CCEC47C /* Support */,
+				7F662A2A7119D926BE38FED5 /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		77FBF22158BAD38F8581E530 /* PanelyTerminalServer */ = {
+			isa = PBXGroup;
+			children = (
+				27B6691BCF8997F91447D88C /* main.swift */,
+			);
+			path = PanelyTerminalServer;
+			sourceTree = "<group>";
+		};
+		7F662A2A7119D926BE38FED5 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				2945D28A2F49855E1F05E9C8 /* Panely.app */,
+				608ADFC5C29B5FF4BF92FF1F /* PanelyTerminalServer */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		819316814D3545FC09EA6E76 /* Panely */ = {
+			isa = PBXGroup;
+			children = (
+				FB9C4338EEEF4CB65EE01446 /* AddProjectPanel.swift */,
+				C05D62CBDB0F77C4C9DD7896 /* AddSSHProject.swift */,
+				912267572CEC19D811B7A1CA /* AgentUsageModel.swift */,
+				7849EED5E22F486028DA42E5 /* Appearance.swift */,
+				2C1A6BD1C6AF5A9F6B5506D3 /* CommandPalette.swift */,
+				BD1DA41078B65A664C2DA4EA /* Composer.swift */,
+				A5F1F074623533F84768A9CC /* DeployPanel.swift */,
+				584C1CAC878255BA07EBEB9D /* Editor.swift */,
+				A5FBF1BAA6BFCCCD29D532B6 /* FileExplorer.swift */,
+				E6FA34AE1CC5E88C3788DAF2 /* GitModel.swift */,
+				3416F813A6D43E7FB7481867 /* GitViews.swift */,
+				285399491E660F6DDD288D8C /* GlobalHotKey.swift */,
+				23021C9FD14022E929C7F74D /* Notifier.swift */,
+				3CF8F6421A5182708E81CB9D /* OpenWith.swift */,
+				AE10074D510A717646B1E177 /* PanelyApp.swift */,
+				A2F7122D7A0CC86FEB0678D6 /* ProjectGroups.swift */,
+				3AB4BD1330B85CE3F7F9F05F /* QuickTerminal.swift */,
+				98FBB6605C73E57DC20309FB /* RemoteTerminal.swift */,
+				E2BF1CADEFCFCF7A04639740 /* SessionStore.swift */,
+				F213FCD96F98CF39B27192AD /* SettingsPages.swift */,
+				D7EECD60F8F77854EEF0507C /* SettingsStore.swift */,
+				B177E5174268487E006C7407 /* SettingsView.swift */,
+				B74957E317268FDA6539F63C /* SourceControlPanel.swift */,
+				B31E7EC4AFAD4B14CE88B53B /* SubagentPanel.swift */,
+				AD5A7C6907D8261CA1E73A75 /* TabAgent.swift */,
+				F4334FE4550626C6B859065E /* Theme.swift */,
+				ED26D2D5049737FD6C1FB14F /* Views.swift */,
+				49A088BED1EC7DE56009524D /* Workspace.swift */,
+			);
+			path = Panely;
+			sourceTree = "<group>";
+		};
+		A44728C3ECCD0D828ED6D01B /* Packages */ = {
+			isa = PBXGroup;
+			children = (
+				BF6D4765EEFDC4A13EF68188 /* panely */,
+				1703C3E08266F77BA31418A0 /* SwiftTerm */,
+			);
+			name = Packages;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		1EC97DBDC6D59C063E16D230 /* Panely */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 07264A98C7E1DEFA39CADF5F /* Build configuration list for PBXNativeTarget "Panely" */;
+			buildPhases = (
+				F12A9B923B65673483E92DC7 /* Sources */,
+				974FC4F9F88D9DB39375C245 /* Resources */,
+				F3BABE3EE092DD9994CE84A5 /* Frameworks */,
+				9F75D015DC0946BEAAFD0E4A /* Embed Dependencies */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				C24693C31506E9D3D478425D /* PBXTargetDependency */,
+			);
+			name = Panely;
+			packageProductDependencies = (
+				27305A61E1E0DED193F23567 /* PanelyCore */,
+				6A23F7B48D4FB7CABEFAB322 /* SwiftTerm */,
+			);
+			productName = Panely;
+			productReference = 2945D28A2F49855E1F05E9C8 /* Panely.app */;
+			productType = "com.apple.product-type.application";
+		};
+		CFAAA067EDD9D865B40B4181 /* PanelyTerminalServer */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 79B6FDFA9E730D0D99AA3C6F /* Build configuration list for PBXNativeTarget "PanelyTerminalServer" */;
+			buildPhases = (
+				D1B91FEEF851032433BE9B61 /* Sources */,
+				EB200CBD472AE3AD94291520 /* Frameworks */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = PanelyTerminalServer;
+			packageProductDependencies = (
+				09DB6EA67BE4AC6A186CC42D /* PanelyCore */,
+			);
+			productName = PanelyTerminalServer;
+			productReference = 608ADFC5C29B5FF4BF92FF1F /* PanelyTerminalServer */;
+			productType = "com.apple.product-type.tool";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		E963D312B22B37372B421969 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = YES;
+				LastUpgradeCheck = 1430;
+				TargetAttributes = {
+					1EC97DBDC6D59C063E16D230 = {
+						ProvisioningStyle = Automatic;
+					};
+					CFAAA067EDD9D865B40B4181 = {
+						ProvisioningStyle = Automatic;
+					};
+				};
+			};
+			buildConfigurationList = 809D5FBBFE78606FC677C2B7 /* Build configuration list for PBXProject "Panely" */;
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				Base,
+				en,
+			);
+			mainGroup = 549474444F67B926D6364864;
+			minimizedProjectReferenceProxies = 1;
+			packageReferences = (
+				D70531FEBD6BDB9C15E2D7AD /* XCLocalSwiftPackageReference "." */,
+				732184751E3A2D842F3D0BF9 /* XCLocalSwiftPackageReference "Vendor/SwiftTerm" */,
+			);
+			preferredProjectObjectVersion = 77;
+			productRefGroup = 7F662A2A7119D926BE38FED5 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				1EC97DBDC6D59C063E16D230 /* Panely */,
+				CFAAA067EDD9D865B40B4181 /* PanelyTerminalServer */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		974FC4F9F88D9DB39375C245 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				CE19EDF5A4E57E16B7C05420 /* Assets.xcassets in Resources */,
+				B77DD8F50ABB7857A7A3639B /* Editor in Resources */,
+				EC8C1F3E2822F167EFE1C4BC /* LICENSE in Resources */,
+				79DD827D8012F743424FCFBB /* THIRD_PARTY_NOTICES.md in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		D1B91FEEF851032433BE9B61 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				5AC1B9562F9B19ACE1CE9BD4 /* main.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		F12A9B923B65673483E92DC7 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				4C71C4FD4997C1061ECCC1B5 /* AddProjectPanel.swift in Sources */,
+				B4CFF8FD84E77168F35ECBA2 /* AddSSHProject.swift in Sources */,
+				AC155411C5900863504F833F /* AgentUsageModel.swift in Sources */,
+				30F040D6DFB0828ACF2D0A67 /* Appearance.swift in Sources */,
+				6084E2558B9128B7C92FF29D /* CommandPalette.swift in Sources */,
+				59D319B54177791986F918E0 /* Composer.swift in Sources */,
+				614F510DE9F7EFBE5FE5113A /* DeployPanel.swift in Sources */,
+				CDFCC6277C032CB39FF4B1E6 /* Editor.swift in Sources */,
+				3AE1096FC6C57A0C229B834C /* FileExplorer.swift in Sources */,
+				47380E91275B2F62236AD5E0 /* GitModel.swift in Sources */,
+				8481790B2BA528DEE6D5826C /* GitViews.swift in Sources */,
+				2C7385E30458C30DB3EC614A /* GlobalHotKey.swift in Sources */,
+				7F4BCE279C1EC04DEE132FE9 /* Notifier.swift in Sources */,
+				06F7AEB417FFF16CF9DC03FA /* OpenWith.swift in Sources */,
+				749BC1568BF3277AF71D8F1A /* PanelyApp.swift in Sources */,
+				D2542FFACB542FA304DFFD7B /* ProjectGroups.swift in Sources */,
+				8DF5A9E697E58DCC8E960C17 /* QuickTerminal.swift in Sources */,
+				DB50A74895D89AC47B75E49D /* RemoteTerminal.swift in Sources */,
+				4989FA05B42A89A920401CF1 /* SessionStore.swift in Sources */,
+				4A9B558B0DCF78C081EDFE6B /* SettingsPages.swift in Sources */,
+				311CD0F9F8F0906AD3B72790 /* SettingsStore.swift in Sources */,
+				6C34D607872BFA2CF48ADA41 /* SettingsView.swift in Sources */,
+				8D66A4ABFA564B354AA42B56 /* SourceControlPanel.swift in Sources */,
+				EA219761394C5E5265AA52F2 /* SubagentPanel.swift in Sources */,
+				EAE8B8461485327C39FD11A6 /* TabAgent.swift in Sources */,
+				67A4F74888F0B2EC62DD16DF /* Theme.swift in Sources */,
+				51FA777175B075D00BAF3A66 /* Views.swift in Sources */,
+				B490BCA40E9E437BA76E23DD /* Workspace.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin PBXTargetDependency section */
+		C24693C31506E9D3D478425D /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = CFAAA067EDD9D865B40B4181 /* PanelyTerminalServer */;
+			targetProxy = 764599E470326349947E6B17 /* PBXContainerItemProxy */;
+		};
+/* End PBXTargetDependency section */
+
+/* Begin XCBuildConfiguration section */
+		0D42C4D8EB7AF735FD885E63 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"$(inherited)",
+					"DEBUG=1",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				MACOSX_DEPLOYMENT_TARGET = 14.0;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = macosx;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = DEBUG;
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+				SWIFT_VERSION = 5.0;
+			};
+			name = Debug;
+		};
+		1D68771B25EC0BA365731688 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_IDENTITY = "Apple Development";
+				CODE_SIGN_STYLE = Automatic;
+				COMBINE_HIDPI_IMAGES = YES;
+				ENABLE_HARDENED_RUNTIME = NO;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/../Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = "io.github.panely-app.PanelyTerminalServer";
+				PRODUCT_NAME = PanelyTerminalServer;
+				SDKROOT = macosx;
+				SWIFT_VERSION = 5.0;
+			};
+			name = Release;
+		};
+		4E0FF770095B59135181C32A /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_IDENTITY = "Apple Development";
+				CODE_SIGN_STYLE = Automatic;
+				COMBINE_HIDPI_IMAGES = YES;
+				CURRENT_PROJECT_VERSION = 1;
+				ENABLE_APP_SANDBOX = NO;
+				ENABLE_HARDENED_RUNTIME = NO;
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = Support/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/../Frameworks",
+				);
+				MARKETING_VERSION = 0.1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = "io.github.panely-app.Panely";
+				SDKROOT = macosx;
+				SWIFT_VERSION = 5.0;
+			};
+			name = Debug;
+		};
+		64C3F22A06A7338C1CFDE849 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_IDENTITY = "Apple Development";
+				CODE_SIGN_STYLE = Automatic;
+				COMBINE_HIDPI_IMAGES = YES;
+				ENABLE_HARDENED_RUNTIME = NO;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/../Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = "io.github.panely-app.PanelyTerminalServer";
+				PRODUCT_NAME = PanelyTerminalServer;
+				SDKROOT = macosx;
+				SWIFT_VERSION = 5.0;
+			};
+			name = Debug;
+		};
+		8F75D953D189D9D1DE5D6112 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_IDENTITY = "Apple Development";
+				CODE_SIGN_STYLE = Automatic;
+				COMBINE_HIDPI_IMAGES = YES;
+				CURRENT_PROJECT_VERSION = 1;
+				ENABLE_APP_SANDBOX = NO;
+				ENABLE_HARDENED_RUNTIME = NO;
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = Support/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/../Frameworks",
+				);
+				MARKETING_VERSION = 0.1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = "io.github.panely-app.Panely";
+				SDKROOT = macosx;
+				SWIFT_VERSION = 5.0;
+			};
+			name = Release;
+		};
+		A961F41CE6F3E038A9BDE50F /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				MACOSX_DEPLOYMENT_TARGET = 14.0;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = macosx;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				SWIFT_OPTIMIZATION_LEVEL = "-O";
+				SWIFT_VERSION = 5.0;
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		07264A98C7E1DEFA39CADF5F /* Build configuration list for PBXNativeTarget "Panely" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				4E0FF770095B59135181C32A /* Debug */,
+				8F75D953D189D9D1DE5D6112 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		79B6FDFA9E730D0D99AA3C6F /* Build configuration list for PBXNativeTarget "PanelyTerminalServer" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				64C3F22A06A7338C1CFDE849 /* Debug */,
+				1D68771B25EC0BA365731688 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		809D5FBBFE78606FC677C2B7 /* Build configuration list for PBXProject "Panely" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				0D42C4D8EB7AF735FD885E63 /* Debug */,
+				A961F41CE6F3E038A9BDE50F /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+/* End XCConfigurationList section */
+
+/* Begin XCLocalSwiftPackageReference section */
+		732184751E3A2D842F3D0BF9 /* XCLocalSwiftPackageReference "Vendor/SwiftTerm" */ = {
+			isa = XCLocalSwiftPackageReference;
+			relativePath = Vendor/SwiftTerm;
+		};
+		D70531FEBD6BDB9C15E2D7AD /* XCLocalSwiftPackageReference "." */ = {
+			isa = XCLocalSwiftPackageReference;
+			relativePath = .;
+		};
+/* End XCLocalSwiftPackageReference section */
+
+/* Begin XCSwiftPackageProductDependency section */
+		09DB6EA67BE4AC6A186CC42D /* PanelyCore */ = {
+			isa = XCSwiftPackageProductDependency;
+			productName = PanelyCore;
+		};
+		27305A61E1E0DED193F23567 /* PanelyCore */ = {
+			isa = XCSwiftPackageProductDependency;
+			productName = PanelyCore;
+		};
+		6A23F7B48D4FB7CABEFAB322 /* SwiftTerm */ = {
+			isa = XCSwiftPackageProductDependency;
+			productName = SwiftTerm;
+		};
+/* End XCSwiftPackageProductDependency section */
+	};
+	rootObject = E963D312B22B37372B421969 /* Project object */;
+}

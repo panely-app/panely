@@ -1,0 +1,84 @@
+name: Panely
+options:
+  bundleIdPrefix: io.github.panely-app
+  deploymentTarget:
+    macOS: "14.0"
+  createIntermediateGroups: true
+packages:
+  PanelyPackage:
+    path: .
+  SwiftTerm:
+    path: Vendor/SwiftTerm
+targets:
+  Panely:
+    type: application
+    platform: macOS
+    sources:
+      - Sources/Panely
+      - Support/Assets.xcassets
+      - path: Support/Editor
+        type: folder
+      - path: LICENSE
+        buildPhase: resources
+      - path: THIRD_PARTY_NOTICES.md
+        buildPhase: resources
+    dependencies:
+      - package: PanelyPackage
+        product: PanelyCore
+      - package: SwiftTerm
+        product: SwiftTerm
+      - target: PanelyTerminalServer
+        embed: true
+        codeSign: true
+        copy:
+          destination: executables
+    info:
+      path: Support/Info.plist
+      properties:
+        CFBundleName: Panely
+        CFBundleDisplayName: Panely
+        CFBundleShortVersionString: "0.1.0"
+        CFBundleVersion: "1"
+        LSMinimumSystemVersion: "14.0"
+        LSApplicationCategoryType: public.app-category.developer-tools
+        NSHighResolutionCapable: true
+        NSPrincipalClass: NSApplication
+        NSDesktopFolderUsageDescription: Panely opens terminals in your project folders.
+        NSDocumentsFolderUsageDescription: Panely opens terminals in your project folders.
+        NSDownloadsFolderUsageDescription: Panely opens terminals in your project folders.
+    settings:
+      base:
+        ASSETCATALOG_COMPILER_APPICON_NAME: AppIcon
+        PRODUCT_BUNDLE_IDENTIFIER: io.github.panely-app.Panely
+        SWIFT_VERSION: "5.0"
+        MARKETING_VERSION: "0.1.0"
+        CURRENT_PROJECT_VERSION: "1"
+        GENERATE_INFOPLIST_FILE: NO
+        CODE_SIGN_STYLE: Automatic
+        CODE_SIGN_IDENTITY: "Apple Development"
+        ENABLE_HARDENED_RUNTIME: NO
+        ENABLE_APP_SANDBOX: NO
+  PanelyTerminalServer:
+    type: tool
+    platform: macOS
+    sources:
+      - Sources/PanelyTerminalServer
+    dependencies:
+      - package: PanelyPackage
+        product: PanelyCore
+    settings:
+      base:
+        PRODUCT_NAME: PanelyTerminalServer
+        SWIFT_VERSION: "5.0"
+        CODE_SIGN_STYLE: Automatic
+        CODE_SIGN_IDENTITY: "Apple Development"
+        ENABLE_HARDENED_RUNTIME: NO
+schemes:
+  Panely:
+    build:
+      targets:
+        Panely: all
+    run:
+      config: Debug
+    archive:
+      config: Release
