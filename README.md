@@ -6,6 +6,12 @@
 
 <p align="center">A native macOS terminal workspace for working with AI coding agents.</p>
 
+<p align="center">
+  <a href="https://github.com/panely-app/panely/actions/workflows/ci.yml"><img src="https://github.com/panely-app/panely/actions/workflows/ci.yml/badge.svg" alt="CI"></a>
+  <a href="LICENSE"><img src="https://img.shields.io/badge/license-MIT-blue" alt="MIT License"></a>
+  <img src="https://img.shields.io/badge/macOS-14%2B-lightgrey" alt="macOS 14 or later">
+</p>
+
 ---
 
 Projects, tabs and split panes live in one window, next to source control, a file explorer and a deploy panel, and Panely shows what Claude Code and Codex
