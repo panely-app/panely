@@ -1,7 +1,14 @@
-# Panely
+<p align="center">
+  <img src="Design/AppIcon-1024.png" width="128" height="128" alt="Panely icon">
+</p>
 
-A native macOS terminal workspace for working with AI coding agents. Projects, tabs and split panes live in one
-window, next to source control, a file explorer and a deploy panel, and Panely shows what Claude Code and Codex
+<h1 align="center">Panely</h1>
+
+<p align="center">A native macOS terminal workspace for working with AI coding agents.</p>
+
+---
+
+Projects, tabs and split panes live in one window, next to source control, a file explorer and a deploy panel, and Panely shows what Claude Code and Codex
 are doing in each tab.
 
 Written in Swift (SwiftUI and AppKit) on top of [SwiftTerm](https://github.com/migueldeicaza/SwiftTerm).
